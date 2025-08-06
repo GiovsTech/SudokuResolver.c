@@ -1,10 +1,9 @@
 #include <stdio.h>
 #define COLS 9
 #define ROWS 9
-#define SQUARES COLS*ROWS
 
 
-int grid[9][9] = {
+int grid[ROWS][COLS] = {
     {2,0,0,5,0,0,6,0,8},
     {0,3,4,1,0,0,7,9,0},
     {0,0,0,2,0,0,1,0,5},
